@@ -1,7 +1,7 @@
 # Architecture
 
 The simple-calculator app and widget use the Model-View-Presenter (MVP) architectural design.
-- models in helpers package
+- models -> helpers package
 - views in activities package
 - presenters in operation package
 
