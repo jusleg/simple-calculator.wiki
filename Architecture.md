@@ -5,4 +5,4 @@ The simple-calculator app and widget use the Model-View-Presenter (MVP) architec
 - views &rarr; activities package
 - presenters &rarr; operation package
 
-![](https://cdn-images-1.medium.com/max/1600/1*oCd0RKoBxNJYQKSHtGkIOQ.png)
+![](https://www.journaldev.com/wp-content/uploads/2017/08/android-mvp-flow.png)
