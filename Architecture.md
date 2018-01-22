@@ -1,5 +1,5 @@
 # Architecture
 
-The simple-calculator app and widget use the Model-View-Controller (MVC) architectural design.
+The simple-calculator app and widget use the Model-View-Presenter (MVP) architectural design.
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/1200px-MVC-Process.svg.png)
+![](https://cdn-images-1.medium.com/max/1600/1*oCd0RKoBxNJYQKSHtGkIOQ.png)
