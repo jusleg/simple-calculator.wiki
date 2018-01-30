@@ -4,4 +4,6 @@ This is the front page of the wiki
 
 ## Table of Contents (Add links to other sections here)
 
-*  [**Architecture**](https://github.com/jusleg/simple-calculator/wiki/Architecture)
+*  [**Design Patterns**](https://github.com/jusleg/simple-calculator/wiki/Design-Patterns)
+*  [**Class Diagrams**](https://github.com/jusleg/simple-calculator/wiki/Class-Diagrams)
+*  [**Class Diagrams**](https://github.com/jusleg/simple-calculator/wiki/Component-Diagrams)
