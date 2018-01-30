@@ -6,4 +6,4 @@ This is the front page of the wiki
 
 *  [**Design Patterns**](https://github.com/jusleg/simple-calculator/wiki/Design-Patterns)
 *  [**Class Diagrams**](https://github.com/jusleg/simple-calculator/wiki/Class-Diagrams)
-*  [**Class Diagrams**](https://github.com/jusleg/simple-calculator/wiki/Component-Diagrams)
+*  [**Component Diagrams**](https://github.com/jusleg/simple-calculator/wiki/Component-Diagrams)
