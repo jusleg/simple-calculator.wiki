@@ -6,7 +6,7 @@ Behavioural Design Patterns:
 
 Creational Design Patterns:
 
-- Factory Method design pattern: All operation classes in the operation package override the same function from the Operation interface. They are used by the OperationFactory class. They don't contain constructor. These factory methods are useful because there are many operations and they can be used at any given time as the type of the operation is only determined at run-time.
+- Factory Method design pattern: All operation classes in the operation package override the same function from the Operation interface. They don't contain constructor. These factory methods are useful because there is many type of operations and they can be used at any given time as the type of the operation is only determined at run-time by the OperationFactory class.
 
 Structural Design Patterns:
 
