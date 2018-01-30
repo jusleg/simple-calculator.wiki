@@ -1,10 +1,10 @@
 # Class Diagrams
 
 ## Package: operations
-https://imgur.com/a/wD0FE
+https://i.imgur.com/LrZ0utg.png
 ## Package: activities
-https://imgur.com/a/cLumI
+https://i.imgur.com/HZuLHLP.png
 ## Package: helpers
-https://imgur.com/a/kDueB
+https://i.imgur.com/vww5N5F.png
 ## Package: extensions
-https://imgur.com/a/joU2J
+https://i.imgur.com/mcymLsp.png
