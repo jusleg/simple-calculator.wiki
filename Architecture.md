@@ -1,6 +1,8 @@
 Behavioural Design Patterns:
 
-- State design pattern: all activity classes are states of the SimpleActivity object class in the activities package.
+- Strategy design pattern: MainActivity, SettingsActivity and WidgetConfigureActivity are subclasses of the SimpleActivity and part of a Strategy pattern design.
+
+- State design pattern:
 
 Creational Design Patterns:
 
