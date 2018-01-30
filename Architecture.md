@@ -7,3 +7,7 @@ Creational Design Patterns:
 - Factory Method design pattern: All operation classes in the operation package.
 
 Structural Design Patterns:
+
+Anti patterns:
+
+- Constant interface pattern in helpers package
