@@ -10,7 +10,7 @@ Creational Design Patterns:
 
 Structural Design Patterns:
 
-- Bridge design pattern: The bridge pattern is used for the class Calculator by the CalculatorImpl and MyWidgetProvider class which overrides its functions.
+- Bridge design pattern: The bridge pattern is used for the class Calculator by the CalculatorImpl and MyWidgetProvider class which overrides its functions and can vary independently.
 
 Anti patterns:
 
