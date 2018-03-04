@@ -1,0 +1,1 @@
+The coding conventions used were the ones outlined by the Kotlin organisation. More can be found here: https://kotlinlang.org/docs/reference/coding-conventions.html
