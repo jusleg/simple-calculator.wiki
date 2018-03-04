@@ -1,0 +1,1 @@
+Any code written for this application must adhere to the standards and conventions laid down by the official kotlin coding conventions available at this url [https://kotlinlang.org/docs/reference/coding-conventions.html](https://kotlinlang.org/docs/reference/coding-conventions.html)
